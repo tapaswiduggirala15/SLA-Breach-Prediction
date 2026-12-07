@@ -1,0 +1,26 @@
+artifact_path: file:///C:/Users/tapas/Downloads/SLA-Breach-Prediction-Project/SLA-Breach-Prediction/mlruns/1/models/m-b7a1a494789745f6b3c95ab0d9fcfdcf/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - numpy.dtype
+    - src.features.add_features
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.0
+model_id: m-b7a1a494789745f6b3c95ab0d9fcfdcf
+model_size_bytes: 8014009
+model_uuid: m-b7a1a494789745f6b3c95ab0d9fcfdcf
+prompts: null
+run_id: 6146f0f5a41f46688e5aed86fdc84018
+utc_time_created: '2026-12-07 10:07:42.003641'
